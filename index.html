@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Control de Agua - Exportar PDF</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header>
+    <h1>Control de Agua del Tanque</h1>
+    <p>Genera un reporte PDF con los datos sobre consumo diario.</p>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>Datos</h2>
+      <div class="tank-info">
+        <span><strong>Capacidad:</strong> 2.000 litros</span>
+        <span><strong>Nivel inicial:</strong> 1.200 litros</span>
+      </div>
+      <table id="consumption-table">
+        <thead>
+          <tr>
+            <th>Fecha</th>
+            <th>Litros usados</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </section>
+
+    <section class="card summary-card">
+      <h2>Resumen del tanque</h2>
+      <div class="summary-grid">
+        <div>
+          <p class="value" id="current-level"></p>
+          <p>Nivel actual estimado</p>
+        </div>
+        <div>
+          <p class="value" id="daily-consumption"></p>
+          <p>Consumo del día</p>
+        </div>
+        <div>
+          <p class="value" id="weekly-consumption"></p>
+          <p>Consumo de la semana</p>
+        </div>
+        <div>
+          <p class="value" id="monthly-consumption"></p>
+          <p>Consumo del mes</p>
+        </div>
+        <div>
+          <p class="value" id="average-consumption"></p>
+          <p>Promedio diario</p>
+        </div>
+      </div>
+    </section>
+
+    <button id="export-pdf">Exportar reporte a PDF</button>
+  </main>
+
+  <footer>
+    <p>Actividad AC10: exporta un PDF con la información del tanque y consumo.</p>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf-autotable/3.5.28/jspdf.plugin.autotable.min.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

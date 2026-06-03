@@ -1,0 +1,115 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, system-ui, sans-serif;
+  background: #f4f7fb;
+  color: #1f2937;
+}
+
+header {
+  padding: 32px 24px 16px;
+  text-align: center;
+  background: #2563eb;
+  color: #ffffff;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2rem;
+}
+
+header p {
+  margin: 12px auto 0;
+  max-width: 680px;
+  font-size: 1rem;
+  opacity: 0.92;
+}
+
+main {
+  max-width: 940px;
+  margin: 24px auto;
+  padding: 0 20px 32px;
+}
+
+.card {
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 16px 40px rgba(15, 23, 42, 0.08);
+  padding: 24px;
+  margin-bottom: 24px;
+}
+
+h2 {
+  margin-top: 0;
+  color: #111827;
+}
+
+.tank-info {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-bottom: 18px;
+  font-size: 0.97rem;
+}
+
+#consumption-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 12px;
+}
+
+#consumption-table th,
+#consumption-table td {
+  padding: 12px 14px;
+  border: 1px solid #e5e7eb;
+}
+
+#consumption-table th {
+  background: #eff6ff;
+  text-align: left;
+}
+
+.summary-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 18px;
+}
+
+.summary-grid div {
+  background: #f8fafc;
+  padding: 16px;
+  border-radius: 12px;
+}
+
+.summary-grid .value {
+  margin: 0;
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #111827;
+}
+
+button {
+  display: inline-block;
+  border: none;
+  border-radius: 9999px;
+  background: #2563eb;
+  color: white;
+  padding: 14px 24px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: transform 0.15s ease, background 0.15s ease;
+}
+
+button:hover {
+  background: #1d4ed8;
+  transform: translateY(-1px);
+}
+
+footer {
+  text-align: center;
+  padding: 20px 0 40px;
+  color: #6b7280;
+}
